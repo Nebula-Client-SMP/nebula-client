@@ -4,6 +4,8 @@
 
 Hi, and welcome! 👋
 
+> 🚀 **The server opens Saturday, December 19 at 12 PM CST (noon).** You can install the client now so you're ready to jump in.
+
 **Nebula SMP** is a small, community modded Minecraft SMP. You start in a limited Overworld, then travel out to 12 custom-generated planets, each with its own unique biomes, mobs, ores, weather and music. The **Nebula Client** is how you get there. It's a normal Fabric mod (a single `.jar` file) that sets up everything the server needs, so you don't have to hunt down 70 mods by hand.
 
 We know a lone `.jar` from a GitHub page can look a bit suspicious, and being careful is a good habit! So this page explains exactly what the client is, what it downloads, and where it gets it from. If something here doesn't make sense, ask us on Discord, we're happy to help.
