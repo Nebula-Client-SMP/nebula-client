@@ -124,3 +124,15 @@ When a new version is out, you'll see an **Update Now** window before the game l
 - Every mod author listed above. Their mods are downloaded straight from their Modrinth pages, never re-uploaded by us. Please go give them some love! ⭐
 
 See you in the stars! ✨
+
+---
+
+<sub>
+
+**A note on AI.** In the spirit of being open with you: Nebula SMP's code was written with the help of Claude, an AI coding assistant. Every change was checked, tested and approved by a person on our team before it reached the server.
+
+We do not support the use of generative AI for art. The server's textures and models come from human artists: the original Minecraft, mod and resource pack creators, and our own team. When we adapt existing art (for example, recoloring a texture for a new type of wood), we do it by editing the original pixels, never with an image generator.
+
+**Artists wanted.** If you're an artist and would like to create original art for Nebula SMP, we'd love to hear from you. This is paid work, with the scope, rate and usage terms agreed with you up front. Reach out to us on the Nebula SMP Discord.
+
+</sub>
