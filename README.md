@@ -1,6 +1,124 @@
-# nebula-client
-Nebula Client releases (Nebula SMP)
+# 🌌 Nebula Client
 
-## Credits
+*The one file you need to play on Nebula SMP*
 
-Credits: Vanilla Tweaks: https://vanillatweaks.net/
+Hi, and welcome! 👋
+
+**Nebula SMP** is a small, friendly modded survival server. You start on Overworld Prime and work your way out to twelve planets, each with its own land, mobs, ores, weather and music. The **Nebula Client** is how you get there. It's a normal Fabric mod (a single `.jar` file) that sets up everything the server needs, so you don't have to hunt down 70 mods by hand.
+
+We know a lone `.jar` from a GitHub page can look a bit suspicious, and being careful is a good habit! So this page explains exactly what the client is, what it downloads, and where it gets it from. If something here doesn't make sense, ask us on Discord, we're happy to help.
+
+📖 **Player wiki (full install guide with pictures of every step):** https://nebula-client-smp.github.io/wiki
+
+---
+
+## ⬇️ Which file do I download?
+
+Open the [**Releases**](https://github.com/Nebula-Client-SMP/nebula-client/releases) page. The newest release is at the top. Open its **Assets** list and pick:
+
+| File | What it's for |
+|---|---|
+| ✅ **`Nebula-Client-26.3.jar`** | **This is the one for Nebula SMP** (Minecraft Java 26.3). Also works in singleplayer. |
+| `Nebula-Client-Lite-26.3.jar` | Lite: the client features only, for playing on **other** servers. Can't join Nebula SMP. |
+| `Nebula-Client.jar` / `Nebula-Client-Lite-26.2.jar` | The same for Minecraft 26.2 (client features only, can't join Nebula SMP). |
+| `deeperdarker-nebula-source.zip` | Source code for the part of the client that's based on Deeper and Darker (its license asks us to share it). You don't need this to play. |
+| `update.txt` | Used by the client's auto-updater. You don't need this. |
+
+The "BETA" in the release name just means the server hasn't officially launched yet. Every build gets its own number, so there are lots of releases.
+
+## 🛠️ Installing (short version)
+
+1. Make a **Fabric** profile for **Minecraft 26.3** (the free [Modrinth App](https://modrinth.com/app) is the easiest way) and give it **6 to 8 GB** of memory.
+2. Put **`Nebula-Client-26.3.jar`** in that profile's `mods` folder. That's the only file you add. Fabric API is already inside it.
+3. Start the game. A small **"Getting Nebula Ready"** window downloads the mods the server uses (from Modrinth, see below), then restarts the game by itself.
+4. On the title screen, click **Join Nebula SMP**. The first time, the server gives you a short code to link your Discord account (you need to be in the Nebula SMP Discord). 🎉
+
+The [wiki's install guide](https://nebula-client-smp.github.io/wiki) walks through every step for Windows, Mac and Linux.
+
+---
+
+## 📦 What's inside the jar
+
+- **Nebula SMP's own content:** the server's custom blocks, items, mobs and creative tabs, so they show up properly in your game.
+- **Client features:** a movable HUD (FPS, coordinates, CPS and more), zoom, performance presets, a galaxy look for menus, the Nebula title screen, and a settings menu on **Right Shift**.
+- **Quality of life:** auto updates, auto rejoin after a server restart, Discord status, and memory warnings.
+- **Deeper and Darker:** our 26.3 port of the Deeper and Darker mod (we call it Nebula Deep). It's kept as its own open-source mod inside the jar, and its source code is attached to every release.
+- **Fabric API**, so you don't need to download it separately.
+
+## 🌐 What it downloads, and from where
+
+The client **only downloads files from [Modrinth](https://modrinth.com)**, the same mod site the Modrinth App and most launchers use. The client never runs installers or `.exe` files.
+
+- It asks Modrinth for an **exact version** of each mod on the list below, never "whatever is newest".
+- Every file is checked against Modrinth's **SHA-512 fingerprint** before it's used. If a download doesn't match, it's thrown away.
+- **Your own mods are safe.** If you already have one of these mods, the client checks your copy on Modrinth: the same version is just used, an older one is swapped for the right one, and a file Modrinth doesn't recognise is switched off (renamed to `.disabled`), never deleted.
+- Everything it installs is listed in **Mod Menu** in game, so you can always see what you have.
+
+The only websites the client talks to are:
+
+| Website | Why |
+|---|---|
+| **GitHub** (this page) | Checking for and downloading Nebula Client updates |
+| **Modrinth** | The mods and resource packs listed below |
+| **Vanilla Tweaks** (vanillatweaks.net) | A few Vanilla Tweaks data packs, for singleplayer worlds only |
+| **Mojang** (resources.download.minecraft.net) | Vanilla Minecraft's own sound and asset files, the same place your launcher gets them |
+
+Some of the downloaded mods have online features of their own (for example **Essential**'s friends list and **Simple Voice Chat**). Those work the same way they would if you installed the mods yourself.
+
+### Mods the server needs (Full client)
+
+These match what's on the server, so you can see its blocks, mobs and items. Click any name to see it on Modrinth.
+
+**Mobs and creatures**
+[Alex's Mobs Continued](https://modrinth.com/project/kYIaHHfw) · [Friends&Foes](https://modrinth.com/project/POQ2i9zu) · [Variants&Ventures](https://modrinth.com/project/lNDRiXkY) · [Naturalist](https://modrinth.com/project/F8BQNPWX) · [Nekoma's Fixed](https://modrinth.com/project/M5tLRhSi)
+
+**Worlds, biomes and weather**
+[Biomes O' Plenty](https://modrinth.com/project/HXF82T3G) · [Wilder Wild](https://modrinth.com/project/AtHRJSUW) · [BetterNether](https://modrinth.com/project/MpzVLzy5) · [BetterEnd](https://modrinth.com/project/gc8OEnCC) · [Snow](https://modrinth.com/project/XVnUIUAQ) · [From The Fog](https://modrinth.com/project/p1WH6sHr)
+
+**Food and cooking**
+[Farmer's Delight Refabricated](https://modrinth.com/project/7vxePowz) · [Chef's Delight](https://modrinth.com/project/pvcsfne4) · [My Nether's Delight Refabricated](https://modrinth.com/project/uIOfYdnw) · [Cooking for Blockheads](https://modrinth.com/project/vJnhuDde)
+
+**Building and decoration**
+[Macaw's Furniture](https://modrinth.com/project/dtWC90iB) · [Macaw's Trapdoors](https://modrinth.com/project/n2fvCDlM) · [Macaw's Roofs](https://modrinth.com/project/B8jaH3P1) · [Macaw's Paths and Pavings](https://modrinth.com/project/VRLhWB91) · [Macaw's Paintings](https://modrinth.com/project/okE6QVAY) · [Macaw's Stairs and Balconies](https://modrinth.com/project/iP3wH1ha) · [Macaw's Windows](https://modrinth.com/project/C7I0BCni) · [Macaw's Doors](https://modrinth.com/project/kNxa8z3e) · [Macaw's Fences and Walls](https://modrinth.com/project/GmwLse2I) · [Macaw's Bridges](https://modrinth.com/project/GURcjz8O) · [Macaw's Holidays](https://modrinth.com/project/rH20L2Lp) · [Macaw's Lights and Lamps](https://modrinth.com/project/w4an97C2) · [Rechiseled](https://modrinth.com/project/B0g2vT6l) · [Copper Rails](https://modrinth.com/project/vdIUVEqI)
+
+**Gameplay**
+[Lootr](https://modrinth.com/project/EltpO5cN) (everyone gets their own loot from chests) · [Waystones](https://modrinth.com/project/LOpKHB2A) · [Simple Voice Chat](https://modrinth.com/project/9eGKb6K1) · [Shogi](https://modrinth.com/project/bi4iCmsw) · [The Immersive Music Mod](https://modrinth.com/project/EgBj3Bnf)
+
+**Recipes and visuals**
+[JEI](https://modrinth.com/project/u6dRKJwZ) (recipe lookup) · [Just Enough Resources](https://modrinth.com/project/uEfK2CXF) · [Entity Texture Features](https://modrinth.com/project/BVzZfTc1) · [ColorLight](https://modrinth.com/project/DbLWxVRd)
+
+**Resource packs**
+[Modded Omelet](https://modrinth.com/project/modded-omelet) (nicer spawn eggs) · [Extra Villagers](https://modrinth.com/project/f9InwpYv) (villagers dressed for their planet) · [Soft Weather](https://modrinth.com/project/soft-weather) · [Dungeons and Taverns](https://modrinth.com/project/dungeons-and-taverns) (textures)
+
+**Libraries** (helper mods the others need to run)
+[CodxLib](https://modrinth.com/project/6oyMM4yX) · [Resourceful Lib](https://modrinth.com/project/G1hIVOrD) · [FrozenLib](https://modrinth.com/project/9KawNmQc) · [Balm](https://modrinth.com/project/MBAkmtvl) · [MezzConfig](https://modrinth.com/project/7tEfOcA7) · [YetAnotherConfigLib](https://modrinth.com/project/1eAoo2KR) · [SuperMartijn642's Core Lib](https://modrinth.com/project/rOUBggPv) · [SuperMartijn642's Config Lib](https://modrinth.com/project/LN9BxssP) · [Fusion](https://modrinth.com/project/p19vrgc2) · [GlitchCore](https://modrinth.com/project/s3dmwKy5) · [BCLib](https://modrinth.com/project/BgNRHReB) · [World Weaver](https://modrinth.com/project/RiN8rDVs) · [Cloth Config API](https://modrinth.com/project/9s6osm5g) · [TerraBlender](https://modrinth.com/project/kkmrDlKT) · [MRU](https://modrinth.com/project/SNVQ2c0g)
+
+### Everyday client mods (Full and Lite)
+
+Handy mods everyone gets. If you already have a newer copy of one of these, yours is kept. Each one can be hidden in the client's settings.
+
+[AppleSkin](https://modrinth.com/project/EsAfCjCV) · [Chat Heads](https://modrinth.com/project/Wb5oqrBJ) · [Essential](https://modrinth.com/project/k2ZPuTBm) · [Jade](https://modrinth.com/project/nvQzSEkH) · [Mod Menu](https://modrinth.com/project/mOgUt4GM) · [Recipe Book Plus](https://modrinth.com/project/lzpmu9zY) · [Shulker Box Tooltip](https://modrinth.com/project/2M01OLQq) · [Xaero's Minimap](https://modrinth.com/project/1bokaNcj) · [Xaero's World Map](https://modrinth.com/project/NcUtCpym)
+
+Plus [**Reimagined Intro**](https://modrinth.com/mod/reimagined-intro) and the libraries it needs, for the animated title screen. You can turn this download off with "Startup animation" in the Nebula settings.
+
+### Optional mods (off until you turn them on)
+
+Nothing here is installed unless you switch it on yourself in the client's settings (Right Shift, Nebula tab).
+
+[Controlify](https://modrinth.com/project/DOUdJVEm) (controller support) · [Searchables](https://modrinth.com/project/fuuu3xnx) · [Better Advancements](https://modrinth.com/project/Q2OqKxDG) · [Crash Assistant](https://modrinth.com/project/ix1qq8Ux) · [Item Highlighter](https://modrinth.com/project/cVNW5lr6) · [Iceberg](https://modrinth.com/project/5faXoLqX) · [Bridging Mod](https://modrinth.com/project/lO3s8hjs) · [YDM's Weapon Master](https://modrinth.com/project/qi1sj2da) · [Ping Wheel](https://modrinth.com/project/QQXAdCzh)
+
+**The Lite client** only installs the everyday client mods, Reimagined Intro and any optional mods you turn on. It doesn't download the server's content mods.
+
+---
+
+## 🔄 Updates
+
+When a new version is out, you'll see an **Update Now** window before the game loads. The client downloads the new jar from this page's Releases, swaps the file and starts again. While you play, it can also download updates in the background so they're ready next time you launch.
+
+## 💜 Credits
+
+- **[Vanilla Tweaks](https://vanillatweaks.net/)** for the packs used in singleplayer.
+- **Deeper and Darker** by Kyanite Mods, which Nebula Deep is ported from (AGPL-3.0). The source for our version is attached to every release.
+- Every mod author listed above. Their mods are downloaded straight from their Modrinth pages, never re-uploaded by us. Please go give them some love! ⭐
+
+See you in the stars! ✨
