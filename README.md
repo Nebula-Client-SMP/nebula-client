@@ -4,7 +4,7 @@
 
 Hi, and welcome! 👋
 
-**Nebula SMP** is a small, friendly modded survival server. You start on Overworld Prime and work your way out to twelve planets, each with its own land, mobs, ores, weather and music. The **Nebula Client** is how you get there. It's a normal Fabric mod (a single `.jar` file) that sets up everything the server needs, so you don't have to hunt down 70 mods by hand.
+**Nebula SMP** is a small, community modded Minecraft SMP. You start on Overworld Prime and work your way out to twelve planets, each with its own land, mobs, ores, weather and music. The **Nebula Client** is how you get there. It's a normal Fabric mod (a single `.jar` file) that sets up everything the server needs, so you don't have to hunt down 70 mods by hand.
 
 We know a lone `.jar` from a GitHub page can look a bit suspicious, and being careful is a good habit! So this page explains exactly what the client is, what it downloads, and where it gets it from. If something here doesn't make sense, ask us on Discord, we're happy to help.
 
