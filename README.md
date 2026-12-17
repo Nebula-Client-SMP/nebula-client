@@ -51,10 +51,10 @@ The [wiki's install guide](https://nebula-client-smp.github.io/wiki) walks throu
 
 ## 🌐 What it downloads, and from where
 
-The client **only downloads files from [Modrinth](https://modrinth.com)**, the same mod site the Modrinth App and most launchers use. The client never runs installers or `.exe` files.
+The client **downloads its mods from [Modrinth](https://modrinth.com)**, the same mod site the Modrinth App and most launchers use. The only exceptions are a few Create add-ons, which come from GitHub (see **Create and machines** below). The client never runs installers or `.exe` files.
 
-- It asks Modrinth for an **exact version** of each mod on the list below, never "whatever is newest".
-- Every file is checked against Modrinth's **SHA-512 fingerprint** before it's used. If a download doesn't match, it's thrown away.
+- It asks for an **exact version** of each mod on the list below, never "whatever is newest".
+- Every file is checked against its **SHA-512 fingerprint** before it's used. If a download doesn't match, it's thrown away.
 - **Your own mods are safe.** If you already have one of these mods, the client checks your copy on Modrinth: the same version is just used, an older one is swapped for the right one, and a file Modrinth doesn't recognise is switched off (renamed to `.disabled`), never deleted.
 - Everything it installs is listed in **Mod Menu** in game, so you can always see what you have.
 
@@ -62,7 +62,7 @@ The only websites the client talks to are:
 
 | Website | Why |
 |---|---|
-| **GitHub** (this page) | Checking for and downloading Nebula Client updates |
+| **GitHub** | Checking for and downloading Nebula Client updates (this page), and a few Create add-ons |
 | **Modrinth** | The mods and resource packs listed below |
 | **Vanilla Tweaks** (vanillatweaks.net) | A few Vanilla Tweaks data packs, for singleplayer worlds only |
 | **Mojang** (resources.download.minecraft.net) | Vanilla Minecraft's own sound and asset files, the same place your launcher gets them |
@@ -87,6 +87,11 @@ These match what's on the server, so you can see its blocks, mobs and items. Cli
 
 **Gameplay**
 [Lootr](https://modrinth.com/project/EltpO5cN) (everyone gets their own loot from chests) · [Waystones](https://modrinth.com/project/LOpKHB2A) · [Simple Voice Chat](https://modrinth.com/project/9eGKb6K1) · [Shogi](https://modrinth.com/project/bi4iCmsw) · [The Immersive Music Mod](https://modrinth.com/project/EgBj3Bnf)
+
+**Create and machines**
+[Create Fly](https://modrinth.com/project/dKvj0eNn) (the Fabric version of Create) · [Create: Steam 'n' Rails](https://modrinth.com/project/create-fly-steam-n-rails-unofficial-port) · [Create Aeronautics](https://github.com/RhysSullivan/aeronautics-fabric-26.3), with Create: Simulated, Create: Offroad and the Sable physics engine
+
+Create Aeronautics isn't on Modrinth for 26.3 yet, so it comes from an unofficial Minecraft 26.3 port on GitHub. Create: Simulated and Steam 'n' Rails each need one small fix from us so they start alongside our other mods, so the client downloads our fixed copies from this page's [releases](https://github.com/Nebula-Client-SMP/nebula-client/releases). Each fix is explained there, and nothing else in those files is changed. Create Aeronautics' art isn't in any of these files: the mod downloads it from its official Modrinth page the first time it starts.
 
 **Recipes and visuals**
 [JEI](https://modrinth.com/project/u6dRKJwZ) (recipe lookup) · [Just Enough Resources](https://modrinth.com/project/uEfK2CXF) · [Entity Texture Features](https://modrinth.com/project/BVzZfTc1) · [ColorLight](https://modrinth.com/project/DbLWxVRd)
@@ -123,7 +128,10 @@ When a new version is out, you'll see an **Update Now** window before the game l
 
 - **[Vanilla Tweaks](https://vanillatweaks.net/)** for the packs used in singleplayer.
 - **Deeper and Darker** by Kyanite Mods, which Nebula Deep is ported from (AGPL-3.0). The source for our version is attached to every release.
-- Every mod author listed above. Their mods are downloaded straight from their Modrinth pages, never re-uploaded by us. Please go give them some love! ⭐
+- **Create** by the Creators of Create, and **Create Fly**, its Fabric version, by ZurrTum.
+- **Create Aeronautics**, **Create: Simulated** and **Create: Offroad** by the Simulated Team, and the **Sable** physics engine by RyanHCode. Thanks to RhysSullivan for the unofficial Minecraft 26.3 port we use.
+- **Create: Steam 'n' Rails** by the Railways Team, and chaevsfe for the Create Fly 26.3 port (LGPL-3.0).
+- Every mod author listed above. Their mods are downloaded straight from their own Modrinth or GitHub pages. The only files we host are the two Create add-ons with our small fix, as their licenses allow. Please go give them all some love! ⭐
 
 See you in the stars! ✨
 
