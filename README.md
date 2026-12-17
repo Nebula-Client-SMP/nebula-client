@@ -35,6 +35,8 @@ The "BETA" in the release name just means the server hasn't officially launched 
 3. Start the game. A small **"Getting Nebula Ready"** window downloads the mods the server uses (from Modrinth, see below), then restarts the game by itself.
 4. On the title screen, click **Join Nebula SMP**. The first time, the server gives you a short code to link your Discord account (you need to be in the Nebula SMP Discord). 🎉
 
+💾 **Disk space:** about **2.5 GB** to start (Minecraft itself, the mods and the resource packs). Your maps, screenshots and worlds add more as you play, so leave a few GB free.
+
 The [wiki's install guide](https://nebula-client-smp.github.io/wiki) walks through every step for Windows, Mac and Linux.
 
 ---
