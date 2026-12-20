@@ -26,7 +26,7 @@ Open the [**Releases**](https://github.com/Nebula-Client-SMP/nebula-client/relea
 | `deeperdarker-nebula-source.zip` | Source code for the part of the client that's based on Deeper and Darker (its license asks us to share it). You don't need this to play. |
 | `update.txt` | Used by the client's auto-updater. You don't need this. |
 
-The "BETA" in the release name just means the server hasn't officially launched yet. Every build gets its own number, so there are lots of releases.
+Every build gets its own number, so there are lots of releases.
 
 ## 🛠️ Installing (short version)
 
@@ -114,7 +114,7 @@ Plus [**Reimagined Intro**](https://modrinth.com/mod/reimagined-intro) and the l
 
 Nothing here is installed unless you switch it on yourself in the client's settings (Right Shift, Nebula tab).
 
-[Controlify](https://modrinth.com/project/DOUdJVEm) (controller support) · [Searchables](https://modrinth.com/project/fuuu3xnx) · [Better Advancements](https://modrinth.com/project/Q2OqKxDG) · [Crash Assistant](https://modrinth.com/project/ix1qq8Ux) · [Item Highlighter](https://modrinth.com/project/cVNW5lr6) · [Iceberg](https://modrinth.com/project/5faXoLqX) · [Bridging Mod](https://modrinth.com/project/lO3s8hjs) · [YDM's Weapon Master](https://modrinth.com/project/qi1sj2da) · [Ping Wheel](https://modrinth.com/project/QQXAdCzh)
+[Controlify](https://modrinth.com/project/DOUdJVEm) (controller support) · [Searchables](https://modrinth.com/project/fuuu3xnx) · [Better Advancements](https://modrinth.com/project/Q2OqKxDG) · [Crash Assistant](https://modrinth.com/project/ix1qq8Ux) · [Distant Horizons](https://modrinth.com/project/uCdwusMi) (see much farther; needs more memory) · [Item Highlighter](https://modrinth.com/project/cVNW5lr6) · [Iceberg](https://modrinth.com/project/5faXoLqX) · [Bridging Mod](https://modrinth.com/project/lO3s8hjs) · [YDM's Weapon Master](https://modrinth.com/project/qi1sj2da) · [Ping Wheel](https://modrinth.com/project/QQXAdCzh)
 
 **The Lite client** only installs the everyday client mods, Reimagined Intro and any optional mods you turn on. It doesn't download the server's content mods.
 
