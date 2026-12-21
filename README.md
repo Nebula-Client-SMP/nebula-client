@@ -4,7 +4,7 @@
 
 Hi, and welcome! 👋
 
-> 🚀 **The server opens Saturday, December 19 at 12 PM CST (noon).** You can install the client now so you're ready to jump in.
+> 🚀 **The server is open!** It opened on Saturday, December 19. Install the client and jump in.
 
 **Nebula SMP** is a small, community modded Minecraft SMP. You start in a limited Overworld, then travel out to 12 custom-generated planets, each with its own unique biomes, mobs, ores, weather and music. The **Nebula Client** is how you get there. It's a normal Fabric mod (a single `.jar` file) that sets up everything the server needs, so you don't have to hunt down 70 mods by hand.
 
@@ -24,6 +24,7 @@ Open the [**Releases**](https://github.com/Nebula-Client-SMP/nebula-client/relea
 | `Nebula-Client-Lite-26.3.jar` | Lite: the client features only, for playing on **other** servers. Can't join Nebula SMP. |
 | `Nebula-Client.jar` / `Nebula-Client-Lite-26.2.jar` | The same for Minecraft 26.2 (client features only, can't join Nebula SMP). |
 | `deeperdarker-nebula-source.zip` | Source code for the part of the client that's based on Deeper and Darker (its license asks us to share it). You don't need this to play. |
+| `sophisticatedbackpacks-nebula-source.zip` | Source code for our version of Sophisticated Backpacks (its license asks us to share it too). You don't need this to play. |
 | `update.txt` | Used by the client's auto-updater. You don't need this. |
 
 Every build gets its own number, so there are lots of releases.
@@ -47,6 +48,7 @@ The [wiki's install guide](https://nebula-client-smp.github.io/wiki) walks throu
 - **Client features:** a movable HUD (FPS, coordinates, CPS and more), zoom, performance presets, a galaxy look for menus, the Nebula title screen, and a settings menu on **Right Shift**.
 - **Quality of life:** auto updates, auto rejoin after a server restart, Discord status, and memory warnings.
 - **Deeper and Darker:** our 26.3 port of the Deeper and Darker mod (we call it Nebula Deep). It's kept as its own open-source mod inside the jar, and its source code is attached to every release.
+- **Sophisticated Backpacks:** our 26.3 port of Sophisticated Backpacks and Sophisticated Core (full client only). It's also kept as its own open-source mod inside the jar, with its source code attached to every release.
 - **Fabric API**, so you don't need to download it separately.
 
 ## 🌐 What it downloads, and from where
@@ -55,7 +57,7 @@ The client **downloads its mods from [Modrinth](https://modrinth.com)**, the sam
 
 - It asks for an **exact version** of each mod on the list below, never "whatever is newest".
 - Every file is checked against its **SHA-512 fingerprint** before it's used. If a download doesn't match, it's thrown away.
-- **Your own mods are safe.** If you already have one of these mods, the client checks your copy on Modrinth: the same version is just used, an older one is swapped for the right one, and a file Modrinth doesn't recognise is switched off (renamed to `.disabled`), never deleted.
+- **Your own mods are safe.** If you already have one of these mods, the client checks your copy on Modrinth: the same version is just used, an older one is swapped for the right one, and a file Modrinth doesn't recognize is switched off (renamed to `.disabled`), never deleted.
 - Everything it installs is listed in **Mod Menu** in game, so you can always see what you have.
 
 The only websites the client talks to are:
@@ -77,7 +79,7 @@ These match what's on the server, so you can see its blocks, mobs and items. Cli
 [Alex's Mobs Continued](https://modrinth.com/project/kYIaHHfw) · [Friends&Foes](https://modrinth.com/project/POQ2i9zu) · [Variants&Ventures](https://modrinth.com/project/lNDRiXkY) · [Naturalist](https://modrinth.com/project/F8BQNPWX)
 
 **Worlds, biomes and weather**
-[Biomes O' Plenty](https://modrinth.com/project/HXF82T3G) · [Wilder Wild](https://modrinth.com/project/AtHRJSUW) · [BetterNether](https://modrinth.com/project/MpzVLzy5) · [BetterEnd](https://modrinth.com/project/gc8OEnCC) · [Snow](https://modrinth.com/project/XVnUIUAQ) · [From The Fog](https://modrinth.com/project/p1WH6sHr)
+[Biomes O' Plenty](https://modrinth.com/project/HXF82T3G) · [Wilder Wild](https://modrinth.com/project/AtHRJSUW) · [BetterNether](https://modrinth.com/project/MpzVLzy5) · [BetterEnd](https://modrinth.com/project/gc8OEnCC) · [Snow](https://modrinth.com/project/XVnUIUAQ)
 
 **Food and cooking**
 [Farmer's Delight Refabricated](https://modrinth.com/project/7vxePowz) · [Chef's Delight](https://modrinth.com/project/pvcsfne4) · [My Nether's Delight Refabricated](https://modrinth.com/project/uIOfYdnw) · [Cooking for Blockheads](https://modrinth.com/project/vJnhuDde)
@@ -99,6 +101,8 @@ Create Aeronautics isn't on Modrinth for 26.3 yet, so it comes from an unofficia
 **Resource packs**
 [Modded Omelet](https://modrinth.com/project/modded-omelet) (nicer spawn eggs) · [Extra Villagers](https://modrinth.com/project/f9InwpYv) (villagers dressed for their planet) · [Soft Weather](https://modrinth.com/project/soft-weather) · [Dungeons and Taverns](https://modrinth.com/project/dungeons-and-taverns) (textures)
 
+One more content mod from Modrinth isn't named here, because it's a surprise you're meant to find in game. It's downloaded and checked exactly like the others.
+
 **Libraries** (helper mods the others need to run)
 [CodxLib](https://modrinth.com/project/6oyMM4yX) · [Resourceful Lib](https://modrinth.com/project/G1hIVOrD) · [FrozenLib](https://modrinth.com/project/9KawNmQc) · [Balm](https://modrinth.com/project/MBAkmtvl) · [MezzConfig](https://modrinth.com/project/7tEfOcA7) · [YetAnotherConfigLib](https://modrinth.com/project/1eAoo2KR) · [SuperMartijn642's Core Lib](https://modrinth.com/project/rOUBggPv) · [SuperMartijn642's Config Lib](https://modrinth.com/project/LN9BxssP) · [Fusion](https://modrinth.com/project/p19vrgc2) · [GlitchCore](https://modrinth.com/project/s3dmwKy5) · [BCLib](https://modrinth.com/project/BgNRHReB) · [World Weaver](https://modrinth.com/project/RiN8rDVs) · [Cloth Config API](https://modrinth.com/project/9s6osm5g) · [TerraBlender](https://modrinth.com/project/kkmrDlKT) · [MRU](https://modrinth.com/project/SNVQ2c0g)
 
@@ -106,7 +110,7 @@ Create Aeronautics isn't on Modrinth for 26.3 yet, so it comes from an unofficia
 
 Handy mods everyone gets. If you already have a newer copy of one of these, yours is kept. Each one can be hidden in the client's settings.
 
-[AppleSkin](https://modrinth.com/project/EsAfCjCV) · [Chat Heads](https://modrinth.com/project/Wb5oqrBJ) · [Essential](https://modrinth.com/project/k2ZPuTBm) · [Jade](https://modrinth.com/project/nvQzSEkH) · [Mod Menu](https://modrinth.com/project/mOgUt4GM) · [Recipe Book Plus](https://modrinth.com/project/lzpmu9zY) · [Shulker Box Tooltip](https://modrinth.com/project/2M01OLQq) · [Xaero's Minimap](https://modrinth.com/project/1bokaNcj) · [Xaero's World Map](https://modrinth.com/project/NcUtCpym)
+[AppleSkin](https://modrinth.com/project/EsAfCjCV) · [Chat Heads](https://modrinth.com/project/Wb5oqrBJ) · [Essential](https://modrinth.com/project/k2ZPuTBm) · [Jade](https://modrinth.com/project/nvQzSEkH) · [Mod Menu](https://modrinth.com/project/mOgUt4GM) · [Mouse Tweaks](https://modrinth.com/project/aC3cM3Vq) · [FerriteCore](https://modrinth.com/project/uXXizFIs) (uses less memory) · [Recipe Book Plus](https://modrinth.com/project/lzpmu9zY) · [Shulker Box Tooltip](https://modrinth.com/project/2M01OLQq) · [Xaero's Minimap](https://modrinth.com/project/1bokaNcj) · [Xaero's World Map](https://modrinth.com/project/NcUtCpym)
 
 Plus [**Reimagined Intro**](https://modrinth.com/mod/reimagined-intro) and the libraries it needs, for the animated title screen. You can turn this download off with "Startup animation" in the Nebula settings.
 
@@ -128,6 +132,7 @@ When a new version is out, you'll see an **Update Now** window before the game l
 
 - **[Vanilla Tweaks](https://vanillatweaks.net/)** for the packs used in singleplayer.
 - **Deeper and Darker** by Kyanite Mods, which Nebula Deep is ported from (AGPL-3.0). The source for our version is attached to every release.
+- **Sophisticated Backpacks** and **Sophisticated Core** by P3pp3rF1y (art by Ridanisaurus), from Salandora's Fabric port (GPL-3.0). Our version is unofficial, so please don't report its problems to them.
 - **Create** by the Creators of Create, and **Create Fly**, its Fabric version, by ZurrTum.
 - **Create Aeronautics**, **Create: Simulated** and **Create: Offroad** by the Simulated Team, and the **Sable** physics engine by RyanHCode. Thanks to RhysSullivan for the unofficial Minecraft 26.3 port we use.
 - **Create: Steam 'n' Rails** by the Railways Team, and chaevsfe for the Create Fly 26.3 port (LGPL-3.0).
